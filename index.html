@@ -2,25 +2,37 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>K. Sowmya Sri - Profile</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Tutorial</title>
 
     <style>
         body {
-            font-family: Arial;
+            font-family: Arial, sans-serif;
             margin: 0;
-            background: #f4f6f9;
+            background-color: #f4f4f4;
         }
 
         header {
-            background: #1e293b;
+            background-color: #333;
             color: white;
+            padding: 15px;
             text-align: center;
-            padding: 20px;
         }
 
-        header h1 {
-            margin: 5px;
+        nav {
+            background-color: #555;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
         }
 
         .container {
@@ -30,24 +42,35 @@
         .section {
             background: white;
             margin-bottom: 20px;
-            padding: 20px;
+            padding: 15px;
             border-radius: 10px;
-            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
         }
 
         h2 {
-            color: #1e293b;
+            color: #333;
         }
 
         ul {
-            list-style-type: square;
+            line-height: 1.8;
         }
 
         footer {
-            background: #1e293b;
+            background-color: #333;
             color: white;
             text-align: center;
             padding: 10px;
+        }
+
+        button {
+            padding: 10px;
+            background-color: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkcyan;
         }
     </style>
 </head>
@@ -55,72 +78,74 @@
 <body>
 
 <header>
-    <h1>B.Avinash</h1>
-    <p>Student of ECE</p>
-    <p>Email: burleavinash66@gmail.com</p>
+    <h1>Web Development Tutorial</h1>
+    <p>Learn HTML, CSS & JavaScript</p>
 </header>
+
+<nav>
+    <a href="#html">HTML</a>
+    <a href="#css">CSS</a>
+    <a href="#js">JavaScript</a>
+</nav>
 
 <div class="container">
 
-    <!-- About -->
-    <div class="section">
-        <h2>About Me</h2>
-        <p>
-            I am B.avinash, an Electronics and Communication Engineering student.
-            I am interested in technology, web development, and learning new skills
-            to build innovative projects.
-        </p>
-    </div>
-
-    <!-- Skills -->
-    <div class="section">
-        <h2>Skills</h2>
+    <!-- HTML Section -->
+    <div class="section" id="html">
+        <h2>HTML Topics</h2>
         <ul>
-            <li>HTML & CSS</li>
-            <li>Basic JavaScript</li>
-            <li>C Programming</li>
-            <li>Python Basics</li>
-            <li>DBMS Concepts</li>
+            <li>Headings (h1 to h6)</li>
+            <li>Paragraphs (p)</li>
+            <li>Links and Images</li>
+            <li>Lists (ul, ol, li)</li>
+            <li>Forms and Inputs</li>
+            <li>Tables</li>
+            <li>Div and Span</li>
         </ul>
     </div>
 
-    <!-- Interests -->
-    <div class="section">
-        <h2>Interests</h2>
+    <!-- CSS Section -->
+    <div class="section" id="css">
+        <h2>CSS Topics</h2>
         <ul>
-            <li>Web Development</li>
-            <li>Electronics Projects</li>
-            <li>Learning New Technologies</li>
-            <li>Problem Solving</li>
+            <li>Selectors</li>
+            <li>Colors and Backgrounds</li>
+            <li>Box Model</li>
+            <li>Flexbox</li>
+            <li>Grid</li>
+            <li>Animations</li>
+            <li>Responsive Design</li>
         </ul>
     </div>
 
-    <!-- Hobbies -->
-    <div class="section">
-        <h2>Hobbies</h2>
+    <!-- JavaScript Section -->
+    <div class="section" id="js">
+        <h2>JavaScript Topics</h2>
         <ul>
-            <li>Listening to Music</li>
-            <li>Watching Movies</li>
-            <li>Browsing Internet</li>
-            <li>Spending time with friends</li>
+            <li>Variables (var, let, const)</li>
+            <li>Functions</li>
+            <li>Events</li>
+            <li>DOM Manipulation</li>
+            <li>Loops</li>
+            <li>Conditions</li>
+            <li>Arrays & Objects</li>
         </ul>
-    </div>
 
-    <!-- Projects -->
-    <div class="section">
-        <h2>Projects</h2>
-        <ul>
-            <li>Personal Portfolio Website</li>
-            <li>Budget Dashboard using HTML & Chart.js</li>
-            <li>Student Profile Page</li>
-        </ul>
+        <button onclick="showMessage()">Click Me</button>
+        <p id="output"></p>
     </div>
 
 </div>
 
 <footer>
-    <p>© 2026b.avinash</p>
+    <p>© 2026 Web Tutorial | Learn & Grow 🚀</p>
 </footer>
+
+<script>
+    function showMessage() {
+        document.getElementById("output").innerText = "JavaScript is working!";
+    }
+</script>
 
 </body>
 </html>
